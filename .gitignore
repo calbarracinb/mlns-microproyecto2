@@ -1,0 +1,7 @@
+ref/
+Enunciado.pdf
+Notebook.ipynb
+TextosODS.xlsx
+__pycache__/
+*.pyc
+.DS_Store
